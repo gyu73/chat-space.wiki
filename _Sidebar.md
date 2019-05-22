@@ -1,1 +1,1 @@
-- [GRPC_Swift](https://github.com/gyu73/chat-space/wiki/GRPC_Sidebar/_edit)
+- [grpc-swift](https://github.com/gyu73/chat-space/wiki/GRPC_Sidebar/_edit)
